@@ -144,7 +144,7 @@ for ei, env in enumerate(ENV):
         ax.set_yscale("log")
         ax.set(title=f"{title}\n{env} surroundings", xlabel="delay after experience", ylabel="%")
 axes[0, 0].legend(fontsize=8)
-fig.suptitle("Experiment 1b: experience effect on state vs on responsiveness, by delay (dotted = pre-registered threshold)")
+fig.suptitle("Experiment 1b: experience effect on state vs on responsiveness, by delay (dotted = pre-specified threshold)")
 fig.savefig(HERE / "delays.png", dpi=120)
 print("\nSaved delays.png and delays_results.npz")
 plt.show()

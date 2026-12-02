@@ -1,4 +1,4 @@
-# Idea 2 simulation: methods and pre-registered checks
+# Idea 2 simulation: methods and pre-specified checks
 
 Written before running the expanded controls (October 24, 2026). Changes after a
 run are logged at the bottom, never edited in place.
@@ -192,10 +192,10 @@ Surroundings mainly set retention (27.4%). Most of magnitude, extent and
 retention variance is run-to-run noise.
 Interpretation: the experience (t = 20-25) has faded by the probe (t = 100).
 With k_base 0.05 and tau_echo 20, about 2% of it is left. The baseline is valid
-for this delay but cannot yet speak to memory. Next step (to be pre-registered
+for this delay but cannot yet speak to memory. Next step (to be pre-specified
 before running): probe at several delays after the experience.
 
-## Experiment 1b: multi-delay probes with paired noise (pre-registered Oct 24, before running)
+## Experiment 1b: multi-delay probes with paired noise (planned Oct 24, before running)
 
 Question: how does the influence of prior experience on internal state and on
 future responsiveness change with time, coupling strength and environment?
@@ -240,7 +240,7 @@ with interactions and store-vs-express distinction, specificity / negative-
 control stimulus, independent-environment control and environment replay.
 
 **Oct 24, Experiment 1b results (delays.py, delays_results.npz, delays.png):**
-- Pre-registered outcome: **"state fades, response persists" never occurred.**
+- Pre-specified outcome: **"state fades, response persists" never occurred.**
   In every condition the changed responsiveness fades together with, and
   slightly before, the retained state (response under 1% by tau = 60 while state
   is still 7-23% of noise distance; both gone by tau = 100). In this frozen
@@ -259,7 +259,7 @@ control stimulus, independent-environment control and environment replay.
   (cross-system history effect), at a similar size to A's.
 - Sanity: uncoupled "different" equals "same" exactly for A, as it must (A
   cannot see B's experience).
-- Caveat: the pre-registered 1% response threshold sits inside the range of the
+- Caveat: the pre-specified 1% response threshold sits inside the range of the
   effect, so the classification flips near 1% (e.g. tau = 0.5) and is fragile
   there. The curves are more informative than the labels.
 
@@ -273,7 +273,7 @@ control stimulus, independent-environment control and environment replay.
 - Note: D_state measured only the features x. The echo h is also part of the
   state and was not measured, so it is a candidate hidden variable.
 
-## Experiment 1c: explaining the delayed peak (pre-registered Oct 24, before running)
+## Experiment 1c: explaining the delayed peak (planned Oct 24, before running)
 
 Frozen model. To isolate within-system effects: coupling 0, fixed
 surroundings, experience "same" (A gets P1 on features 1-2) vs none, paired
@@ -326,7 +326,7 @@ Competing explanations and what each predicts:
   carries roughly 80-95% of the effect, and the echo, a hidden variable that
   D_state did not measure, carries the rest, shrinking as the echo fades.
 
-## Experiment 1d: joint readout and history decoding (pre-registered Oct 24, before running)
+## Experiment 1d: joint readout and history decoding (planned Oct 24, before running)
 
 Question: when coupling blends two histories, is the information lost, or
 redistributed into the pair? Frozen model, fixed surroundings.
@@ -391,7 +391,7 @@ chance level is computed once per target and readout (at coupling 0.3, delay
 - Probe responses carried less history information than the state itself at
   every delay.
 
-## Experiment 2: memory mechanisms compared (pre-registered Oct 24, before running)
+## Experiment 2: memory mechanisms compared (planned Oct 24, before running)
 
 Question: does memory stored in the connections (plasticity) do anything that
 a generic slow memory variable cannot, when both are matched in strength and
@@ -453,7 +453,7 @@ trace_gain = 0.0763, eta = 0.011.
   with the same lifetime). It survives the activity reset (30.3%) and
   transfers to a naive system (30.3%, the same number, as it must be: the two
   are the same intervention). But the state does not return near baseline
-  (21.5% of noise distance at delay 100, 31.7% at 150; the pre-registered bar
+  (21.5% of noise distance at delay 100, 31.7% at 150; the pre-specified bar
   was 5%), so "state fades, response persists" is not met by the criterion.
   Relative to its state footprint, though, plastic memory shows up mostly as
   changed responsiveness (response/state about 1.0 at delay 100, vs about 0.07
@@ -477,7 +477,7 @@ trace_gain = 0.0763, eta = 0.011.
   reset/transfer survival, the response-over-state decoding, the shuffle effect
   and the specificity puzzle.
 
-## Experiment 2b: systematic vs idiosyncratic effects (pre-registered Oct 24, before running)
+## Experiment 2b: systematic vs idiosyncratic effects (planned Oct 24, before running)
 
 Question: is plastic memory's missing pathway specificity real, or an artifact
 of D_response counting run-by-run divergence?
@@ -539,7 +539,7 @@ noise-drift explanation is wrong.
   (22.5% to 8.4%). The ranking holds; the gap is smaller than the per-run
   figures (79% vs 33%) suggested.
 
-## Experiment 2c: can plastic memory stay on the trained pathway? (pre-registered Oct 24, before running)
+## Experiment 2c: can plastic memory stay on the trained pathway? (planned Oct 24, before running)
 
 Question: does a sparser network, or learning that happens only during input,
 keep plastic memory on the trained pathway (features 1-2) instead of spreading
@@ -626,7 +626,7 @@ Calibrated eta: input-gated 0.0759, random sparse 0.0138, modular 0.0131
   probe. Next: a read-only probe (learning frozen during the probe and
   response window), and learning restricted to links that exist in J0.
 
-## Experiment 2d: Experiment 2c with read-only probes (pre-registered Oct 24, before running)
+## Experiment 2d: Experiment 2c with read-only probes (planned Oct 24, before running)
 
 Question: once the probe can no longer write into the connections, do the
 structure and gating results from 2c hold?
@@ -667,7 +667,7 @@ memory to feature 5, and both explanations need revisiting.
 Calibrated eta with the read-only probe: dense 0.0572, input-gated 0.276,
 random sparse 0.109, modular 0.0862, about 5 times the 2c values (0.011,
 0.0759, 0.0138, 0.0131). In 2c, learning during the probe had supplied part of
-the matched 25% effect; with it removed, the pre-registered calibration rule
+the matched 25% effect; with it removed, the pre-specified calibration rule
 raised eta to make up the difference.
 
 **This changed the regime (unplanned, reported as found).** At these rates
@@ -705,7 +705,7 @@ which stops when the input stops, stays in the 2c regime (20.0% to 10.4%,
   rates (no recalibration), so only the probe changes; and report whether
   learning is self-reinforcing as part of every plastic result.
 
-## Experiments 2e, 3, 4 and 5 (all pre-registered Oct 24, before any of them ran)
+## Experiments 2e, 3, 4 and 5 (all pre-specified Oct 24, before any of them ran)
 
 Every plastic result below also reports whether learning was
 self-reinforcing: the systematic feature-1 effect at the last delay is larger
@@ -813,11 +813,11 @@ Predictions:
   probe; with read-only probes, the surviving direct 1,2 -> 5 links carried
   only a small effect (1.96%). Having a path is not enough for strong spread;
   the dense network's extra paths and loops matter.
-- **Exploratory, not pre-registered:** the "state fades, response persists"
+- **Exploratory, not pre-specified:** the "state fades, response persists"
   criterion (state below 5%, systematic feature-1 effect above null) is met by
   random sparse at delay 100 (4.6%, 6.50%) and 150 (3.2%, 5.33%), and by
   input-gated at delay 150 (3.2%, 2.33%). First time any variant meets it;
-  needs confirming in its own pre-registered run.
+  needs confirming in its own pre-specified run.
 
 **Experiment 3 (robustness, 10 networks):** all six findings robust.
 R1 propagation lag 10/10 (12.4-18.0 time units); R2 reset removes 85-95%
@@ -873,7 +873,7 @@ self-reinforcing in any network under the Experiment 2 protocol.
 - The size depends on a_env (0.02, a placeholder); the environment's share is
   small here but the longest-lasting of the three stores measured.
 
-## Experiment 2f: confirming "state fades, response persists" (pre-registered Oct 24, before running)
+## Experiment 2f: confirming "state fades, response persists" (planned Oct 24, before running)
 
 Question: is the exploratory 2e observation real? Confirmatory test on new,
 independent noise.

@@ -8,7 +8,7 @@ It is part of an independent research project on *experience-dependent persisten
 
 ## Key findings
 
-Every experiment was pre-registered in [`METHODS.md`](METHODS.md) before it ran. Failed predictions are kept and reported.
+Every experiment was planned in [`METHODS.md`](METHODS.md), with its predictions and pass criteria written down before it ran. Failed predictions are kept and reported.
 
 | Finding | Evidence |
 | --- | --- |
@@ -19,7 +19,7 @@ Every experiment was pre-registered in [`METHODS.md`](METHODS.md) before it ran.
 | An active environment keeps a small but long-lasting trace | Environment effect 0.26% → 0.23% while the systems' own effect fell 12.45% → 3.85% |
 | Core findings are robust across networks | Six findings held across 10 random networks |
 
-**Limits:** several pre-registered predictions failed. For example, input-gated specificity fell short of its bar. All results use placeholder parameters, and the confirmatory test used one network.
+**Limits:** several pre-specified predictions failed. For example, input-gated specificity fell short of its bar. All results use placeholder parameters, and the confirmatory test used one network.
 
 ## The model
 
@@ -65,13 +65,13 @@ Several experiments run hundreds of simulations in parallel and can take a while
 | `robustness.py` | 3: do the key findings hold across 10 random networks? |
 | `store_express.py` | 4: store vs express (thresholds × saturation) |
 | `envswap.py` | 5: does history persist in the environment? |
-| `METHODS.md` | Pre-registered methods, pass criteria and change log |
+| `METHODS.md` | Pre-specified methods, pass criteria and change log |
 | `*.png` | Result figures |
 | `Where History Lives - Full Report.pdf` | Full report |
 | `Project Summary - Relational Cellular Persistence.pdf` | Summary of the wider research project |
 
 ## Notes
 
-Every result was checked against the pre-registered criteria and logged in `METHODS.md`.
+Every result was checked against the pre-specified criteria and logged in `METHODS.md`.
 
 Author: Abri Kruger
